@@ -20,7 +20,7 @@ The display's MISO line is not connected, so SPI runs 3-wire with an explicit bu
 | Display | Harness colour | S2 GPIO |
 | ------- | -------------- | ------- |
 | BUSY    | Purple         | 9       |
-| RST     | Orange         | 35      |
+| RST     | Orange         | 34      |
 | DC      | White          | 33      |
 | CS      | Blue           | 12      |
 | SCK     | Green          | 7       |
