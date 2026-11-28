@@ -9,7 +9,7 @@
 
 // Panel pins on the S2 Mini
 static constexpr int EPD_BUSY = 9;
-static constexpr int EPD_RST = 35;
+static constexpr int EPD_RST = 34;
 static constexpr int EPD_DC = 33;
 static constexpr int EPD_CS = 12;
 static constexpr int EPD_SCK = 7;
