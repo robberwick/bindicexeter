@@ -1,0 +1,11 @@
+{
+  "name": "bindicexeter pr-1",
+  "version": "4d0f140",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S2",
+      "parts": [{ "path": "firmware.bin?v=4d0f140", "offset": 0 }]
+    }
+  ]
+}
