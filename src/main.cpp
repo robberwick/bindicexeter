@@ -12,7 +12,7 @@
 
 namespace {
 
-constexpr uint64_t kProductionSleepSeconds = 10800;
+constexpr uint64_t kProductionSleepSeconds = 6 * 60 * 60;
 constexpr uint64_t kDevelopmentSleepSeconds = 20;
 constexpr uint64_t kErrorSleepSeconds = 300;
 

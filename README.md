@@ -51,7 +51,7 @@ cp data/config.example.json data/config.json
 USB serial (see below) instead of building a filesystem image.
 
 - `uprn` - the Unique Property Reference Number for the address, 10-15 digits.
-- `production_mode` - `true` sleeps for 3 hours between updates; `false` sleeps 20 seconds for bench testing and adds
+- `production_mode` - `true` sleeps for 6 hours between updates; `false` sleeps 20 seconds for bench testing and adds
   a `DEV` marker to the footer.
 
 To find a UPRN, query the address finder with the URL-encoded address:
@@ -114,7 +114,7 @@ On the display, collections are grouped by date and headed with a relative label
 If NTP is unavailable the device still draws the schedule, using absolute dates (`Tue 10 Nov`) and a
 `Clock not synced` footer.
 
-Sleep intervals: 3 hours in production, 20 seconds in development, 300 seconds after any error screen
+Sleep intervals: 6 hours in production, 20 seconds in development, 300 seconds after any error screen
 (`LittleFS mount failed`, `config.json missing`, `WiFi connect failed`, `HTTP <code>`, `Bad response`,
 `No collections parsed`, ...).
 
